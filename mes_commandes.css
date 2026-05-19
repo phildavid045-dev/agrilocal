@@ -1,0 +1,225 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: linear-gradient(160deg, #f1f8e9 0%, #fafafa 100%);
+}
+
+main { flex: 1; padding-bottom: 60px; }
+footer { margin-top: auto; }
+
+.page-title {
+    font-size: 26px;
+    color: #2e7d32;
+    border-bottom: 3px solid #ffcc00;
+    padding-bottom: 10px;
+    display: inline-block;
+    margin: 28px 0 20px;
+}
+
+.nav-client {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.nav-client a {
+    padding: 8px 18px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+    border: 2px solid #2e7d32;
+    color: #2e7d32;
+    transition: all 0.3s;
+    white-space: nowrap;
+}
+
+.nav-client a.active, .nav-client a:hover {
+    background: #2e7d32;
+    color: white;
+}
+
+.success-banner {
+    background: linear-gradient(135deg, #2e7d32, #43a047);
+    color: white;
+    border-radius: 12px;
+    padding: 14px 18px;
+    margin-bottom: 22px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 12px rgba(46,125,50,0.2);
+}
+
+.commandes-liste {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 80px;
+}
+
+.commande-card {
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    overflow: hidden;
+}
+
+.commande-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 20px;
+    background: #f9f9f9;
+    border-bottom: 1px solid #eee;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.cmd-id { font-weight: 700; color: #2e7d32; font-size: 15px; }
+.cmd-date { color: #888; font-size: 13px; }
+
+.statut-badge {
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.statut-badge a {
+    background: #e53935;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    transition: background 0.2s;
+}
+
+.statut-badge a:hover { background: #c62828; }
+
+.commande-body { padding: 16px 20px; }
+
+.detail-ligne {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 9px 0;
+    border-bottom: 1px dashed #f0f0f0;
+    font-size: 14px;
+    gap: 10px;
+}
+
+.detail-ligne:last-child { border-bottom: none; }
+
+.produit-nom { color: #333; font-weight: 500; }
+.produit-qty { color: #aaa; font-size: 13px; margin-left: 6px; }
+.produit-prix { color: #ff5722; font-weight: 700; white-space: nowrap; }
+
+.commande-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px 20px;
+    background: #f9f9f9;
+    border-top: 1px solid #eee;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.total-label { font-weight: 600; color: #444; font-size: 14px; }
+.total-montant { font-size: 20px; font-weight: 800; color: #2e7d32; }
+
+.empty-commandes {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    margin-bottom: 80px;
+}
+
+.empty-commandes i { font-size: 55px; color: #ddd; margin-bottom: 16px; display: block; }
+.empty-commandes h2 { color: #333; margin-bottom: 8px; font-size: 20px; }
+.empty-commandes p { color: #888; font-size: 14px; margin-bottom: 20px; }
+
+.empty-commandes a {
+    background: #2e7d32;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: 600;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.empty-commandes a:hover { background: #1b5e20; }
+
+@media (max-width: 768px) {
+
+    main { padding-bottom: 80px; }
+    .page-title { font-size: 20px; margin: 20px 0 16px; }
+
+    .nav-client {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 6px;
+        -webkit-overflow-scrolling: touch;
+        gap: 8px;
+    }
+
+    .nav-client a { flex-shrink: 0; font-size: 12px; padding: 7px 14px; }
+
+    .success-banner { padding: 12px 14px; font-size: 13px; }
+
+    .commande-header {
+        padding: 12px 14px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cmd-id { font-size: 14px; }
+    .cmd-date { font-size: 12px; }
+
+    .commande-body { padding: 12px 14px; }
+    .detail-ligne { font-size: 13px; padding: 8px 0; }
+    .produit-qty { font-size: 12px; }
+
+    .commande-footer {
+        padding: 10px 14px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    .total-montant { font-size: 18px; }
+    .total-label { font-size: 13px; }
+
+    .empty-commandes { padding: 40px 16px; margin-bottom: 80px; }
+    .empty-commandes i { font-size: 44px; }
+    .empty-commandes h2 { font-size: 18px; }
+}
+
+@media (max-width: 480px) {
+    .page-title { font-size: 18px; }
+    .commande-header { padding: 10px 12px; }
+    .commande-body { padding: 10px 12px; }
+    .commande-footer { padding: 10px 12px; }
+    .total-montant { font-size: 16px; }
+    .detail-ligne { font-size: 12px; }
+    .statut-badge { font-size: 11px; padding: 5px 10px; }
+}

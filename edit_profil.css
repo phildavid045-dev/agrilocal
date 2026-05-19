@@ -1,0 +1,155 @@
+  body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background: linear-gradient(160deg, #f1f8e9 0%, #fafafa 100%);
+        }
+        main { flex: 1; padding: 40px 0 60px; }
+        footer { margin-top: auto; }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #2e7d32;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            margin-bottom: 24px;
+            padding: 8px 16px;
+            border-radius: 8px;
+            background: #e8f5e9;
+        }
+        .back-btn:hover { background: #c8e6c9; }
+
+        .edit-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+        @media (max-width: 768px) { .edit-grid { grid-template-columns: 1fr; } }
+
+        .form-card {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+            padding: 28px;
+        }
+        .form-card h2 {
+            font-size: 18px;
+            color: #2e7d32;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .photo-wrapper {
+            position: relative;
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 16px;
+            cursor: pointer;
+        }
+        .photo-wrapper:hover .photo-overlay { opacity: 1; }
+        .avatar-circle {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #2e7d32, #66bb6a);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 38px;
+            color: white;
+            font-weight: 700;
+            border: 4px solid white;
+            box-shadow: 0 4px 15px rgba(46,125,50,0.25);
+            overflow: hidden;
+        }
+        .avatar-circle img { width: 100%; height: 100%; object-fit: cover; }
+        .photo-overlay {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            border-radius: 50%;
+            background: rgba(0,0,0,0.45);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s;
+            gap: 4px;
+        }
+        .photo-overlay i { font-size: 20px; color: white; }
+        .photo-overlay span { font-size: 11px; color: white; font-weight: 600; }
+        #photo-input { display: none; }
+
+        .form-group { margin-bottom: 16px; }
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            color: #444;
+            font-size: 14px;
+            margin-bottom: 6px;
+        }
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 11px 14px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 14px;
+            outline: none;
+            transition: border-color 0.3s;
+            background: #fafafa;
+            font-family: inherit;
+        }
+        .form-group input:focus,
+        .form-group textarea:focus { border-color: #2e7d32; background: white; }
+        .form-group textarea { resize: vertical; min-height: 90px; }
+
+        .input-wrapper { position: relative; }
+        .input-wrapper i.ico {
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #aaa;
+            font-size: 14px;
+        }
+        .input-wrapper input { padding-left: 36px; }
+        .eye-toggle {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            cursor: pointer;
+            color: #aaa;
+        }
+
+        .btn-save {
+            width: 100%;
+            padding: 12px;
+            background: #2e7d32;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.3s;
+            margin-top: 6px;
+        }
+        .btn-save:hover { background: #1b5e20; }
+
+        .alert-error {
+            background: #fdecea;
+            color: #c62828;
+            border-left: 4px solid #e53935;
+            padding: 12px 16px;
+            border-radius: 8px;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }

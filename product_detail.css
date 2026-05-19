@@ -1,0 +1,352 @@
+ .product-detail-wrapper {
+        padding: 36px 0 60px;
+        background: linear-gradient(160deg, #f1f8e9 0%, #fafafa 100%);
+        min-height: 60vh;
+    }
+
+    .back-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        color: #2e7d32;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 14px;
+        margin-bottom: 24px;
+        padding: 8px 16px;
+        border-radius: 8px;
+        background: #e8f5e9;
+        transition: background 0.2s;
+    }
+    .back-btn:hover { background: #c8e6c9; }
+
+    .product-detail-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+        margin-bottom: 40px;
+    }
+
+    .product-detail-img {
+        border-radius: 16px;
+        overflow: hidden;
+        background: white;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        height: 380px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .product-detail-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .product-detail-img i { font-size: 100px; color: #a5d6a7; }
+
+    .product-detail-info {
+        background: white;
+        border-radius: 16px;
+        padding: 28px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    }
+
+    .product-category {
+        display: inline-block;
+        background: #e8f5e9;
+        color: #2e7d32;
+        padding: 4px 12px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: 700;
+        text-transform: uppercase;
+        margin-bottom: 12px;
+    }
+
+    .product-detail-name {
+        font-size: 28px;
+        font-weight: 800;
+        color: #222;
+        margin-bottom: 12px;
+    }
+
+    .product-detail-rating {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 16px;
+    }
+
+    .stars { color: #ffcc00; font-size: 18px; }
+    .rating-text { color: #888; font-size: 14px; }
+
+    .product-detail-price {
+        font-size: 32px;
+        font-weight: 800;
+        color: #ff5722;
+        margin-bottom: 16px;
+    }
+
+    .product-detail-desc {
+        color: #666;
+        font-size: 15px;
+        line-height: 1.7;
+        margin-bottom: 20px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #f0f0f0;
+    }
+
+    .product-meta {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 22px;
+    }
+
+    .meta-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 14px;
+        color: #555;
+    }
+
+    .meta-item i { color: #2e7d32; width: 18px; }
+    .meta-item strong { color: #333; }
+
+    .stock-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 14px;
+        border-radius: 20px;
+        font-size: 13px;
+        font-weight: 700;
+    }
+
+    .stock-badge.in-stock    { background: #e8f5e9; color: #2e7d32; }
+    .stock-badge.low-stock   { background: #fff3e0; color: #ff9800; }
+    .stock-badge.out-of-stock { background: #fdecea; color: #e53935; }
+
+    .btn-add-detail {
+        width: 100%;
+        padding: 16px;
+        background: linear-gradient(135deg, #2e7d32, #43a047);
+        color: white;
+        border: none;
+        border-radius: 12px;
+        font-size: 16px;
+        font-weight: 700;
+        cursor: pointer;
+        transition: all 0.3s;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        box-shadow: 0 4px 15px rgba(46,125,50,0.3);
+    }
+
+    .btn-add-detail:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(46,125,50,0.35); }
+    .btn-add-detail:disabled { background: #ccc; cursor: not-allowed; box-shadow: none; transform: none; }
+
+    .avis-section {
+        background: white;
+        border-radius: 16px;
+        padding: 28px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+        margin-bottom: 24px;
+    }
+
+    .avis-section h2 {
+        font-size: 22px;
+        font-weight: 800;
+        color: #222;
+        margin-bottom: 8px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .avis-section h2 i { color: #ffcc00; }
+
+    .avis-summary {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        padding: 20px;
+        background: #f9f9f9;
+        border-radius: 12px;
+        margin-bottom: 24px;
+        flex-wrap: wrap;
+    }
+
+    .big-note {
+        font-size: 52px;
+        font-weight: 800;
+        color: #2e7d32;
+        line-height: 1;
+    }
+
+    .avis-summary .stars { font-size: 22px; }
+    .avis-summary .nb-avis { color: #888; font-size: 14px; }
+
+    .avis-form {
+        background: #f9fbe7;
+        border: 2px solid #c8e6c9;
+        border-radius: 12px;
+        padding: 22px;
+        margin-bottom: 28px;
+    }
+
+    .avis-form h3 {
+        font-size: 17px;
+        font-weight: 700;
+        color: #2e7d32;
+        margin-bottom: 16px;
+    }
+
+    .star-rating {
+        display: flex;
+        gap: 8px;
+        margin-bottom: 16px;
+        flex-direction: row-reverse;
+        justify-content: flex-end;
+    }
+
+    .star-rating input { display: none; }
+
+    .star-rating label {
+        font-size: 32px;
+        color: #ddd;
+        cursor: pointer;
+        transition: color 0.2s;
+    }
+
+    .star-rating label:hover,
+    .star-rating label:hover ~ label,
+    .star-rating input:checked ~ label {
+        color: #ffcc00;
+    }
+
+    .avis-form textarea {
+        width: 100%;
+        padding: 12px 14px;
+        border: 2px solid #e0e0e0;
+        border-radius: 8px;
+        font-size: 14px;
+        outline: none;
+        transition: border-color 0.3s;
+        resize: vertical;
+        min-height: 100px;
+        font-family: inherit;
+        background: white;
+    }
+
+    .avis-form textarea:focus { border-color: #2e7d32; }
+
+    .btn-submit-avis {
+        padding: 12px 28px;
+        background: #2e7d32;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 15px;
+        font-weight: 700;
+        cursor: pointer;
+        margin-top: 12px;
+        transition: background 0.3s;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .btn-submit-avis:hover { background: #1b5e20; }
+
+    .avis-liste { display: flex; flex-direction: column; gap: 16px; }
+
+    .avis-card {
+        border: 1px solid #f0f0f0;
+        border-radius: 12px;
+        padding: 18px;
+        transition: box-shadow 0.2s;
+    }
+
+    .avis-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.06); }
+
+    .avis-header {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 10px;
+        flex-wrap: wrap;
+    }
+
+    .avis-avatar {
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #2e7d32, #66bb6a);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: 700;
+        font-size: 14px;
+        overflow: hidden;
+        flex-shrink: 0;
+    }
+
+    .avis-avatar img { width: 100%; height: 100%; object-fit: cover; }
+    .avis-client-name { font-weight: 700; color: #333; font-size: 15px; }
+    .avis-date { color: #aaa; font-size: 12px; margin-left: auto; }
+    .avis-stars { color: #ffcc00; font-size: 15px; }
+    .avis-commentaire { color: #555; font-size: 14px; line-height: 1.6; margin-top: 8px; }
+
+    .alert-success {
+        background: #e8f5e9;
+        color: #2e7d32;
+        border-left: 4px solid #43a047;
+        padding: 12px 16px;
+        border-radius: 8px;
+        margin-bottom: 20px;
+        font-size: 14px;
+    }
+
+    .alert-error {
+        background: #fdecea;
+        color: #c62828;
+        border-left: 4px solid #e53935;
+        padding: 12px 16px;
+        border-radius: 8px;
+        margin-bottom: 16px;
+        font-size: 14px;
+    }
+
+    .no-avis {
+        text-align: center;
+        padding: 30px;
+        color: #aaa;
+        font-size: 15px;
+    }
+
+    .no-avis i { font-size: 36px; color: #ddd; display: block; margin-bottom: 10px; }
+
+    @media (max-width: 768px) {
+        .product-detail-grid { grid-template-columns: 1fr; gap: 18px; }
+        .product-detail-img { height: 240px; }
+        .product-detail-name { font-size: 22px; }
+        .product-detail-price { font-size: 26px; }
+        .avis-summary { gap: 12px; }
+        .big-note { font-size: 40px; }
+        .avis-section { padding: 18px; }
+        .avis-form { padding: 16px; }
+        .star-rating label { font-size: 26px; }
+    }
+
+    @media (max-width: 480px) {
+        .product-detail-img { height: 200px; }
+        .product-detail-name { font-size: 20px; }
+        .avis-date { margin-left: 0; width: 100%; }
+    }

@@ -1,0 +1,247 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main { flex: 1; padding: 30px 0 60px; }
+footer { margin-top: auto; }
+
+.page-title {
+    font-size: 26px;
+    color: #2e7d32;
+    border-bottom: 3px solid #ffcc00;
+    padding-bottom: 10px;
+    display: inline-block;
+    margin-bottom: 24px;
+}
+
+.alert-success {
+    background: #e8f5e9;
+    color: #2e7d32;
+    border-left: 4px solid #43a047;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.filtres {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.filtre-btn {
+    padding: 8px 18px;
+    border-radius: 30px;
+    border: 2px solid #e0e0e0;
+    background: white;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    color: #666;
+    transition: all 0.2s;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.filtre-btn:hover, .filtre-btn.active {
+    border-color: #2e7d32;
+    background: #2e7d32;
+    color: white;
+}
+
+.commandes-liste {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.commande-card {
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    overflow: hidden;
+}
+
+.commande-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 20px;
+    background: #f9f9f9;
+    border-bottom: 1px solid #eee;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.cmd-id { font-weight: 700; color: #2e7d32; font-size: 15px; }
+.cmd-date { color: #888; font-size: 13px; }
+
+.statut-badge {
+    padding: 5px 14px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    color: white;
+    white-space: nowrap;
+}
+
+.commande-body { padding: 16px 20px; }
+
+.client-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.client-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #2e7d32, #66bb6a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.client-name { font-weight: 600; color: #333; font-size: 15px; }
+.client-email { color: #888; font-size: 13px; }
+
+.detail-ligne {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px dashed #f0f0f0;
+    font-size: 14px;
+    gap: 10px;
+}
+
+.detail-ligne:last-child { border-bottom: none; }
+
+.commande-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 20px;
+    background: #f9f9f9;
+    border-top: 1px solid #eee;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.total-amount { font-size: 20px; font-weight: 800; color: #2e7d32; }
+
+.statut-form { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+.statut-select {
+    padding: 8px 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    outline: none;
+    cursor: pointer;
+    transition: border-color 0.3s;
+}
+
+.statut-select:focus { border-color: #2e7d32; }
+
+.btn-update {
+    padding: 8px 18px;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-update:hover { background: #1b5e20; }
+
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.empty-state i { font-size: 55px; color: #ddd; margin-bottom: 16px; display: block; }
+.empty-state h2 { color: #333; margin-bottom: 8px; }
+.empty-state p { color: #888; font-size: 14px; }
+
+@media (max-width: 768px) {
+    main { padding: 20px 0 50px; }
+
+    .page-title { font-size: 22px; }
+
+    .filtres {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 8px;
+        -webkit-overflow-scrolling: touch;
+        gap: 8px;
+    }
+
+    .filtre-btn {
+        padding: 7px 14px;
+        font-size: 12px;
+        flex-shrink: 0;
+    }
+
+    .commande-header {
+        padding: 12px 14px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .cmd-id { font-size: 14px; }
+    .cmd-date { font-size: 12px; }
+
+    .commande-body { padding: 14px; }
+
+    .client-info { margin-bottom: 12px; padding-bottom: 12px; }
+    .client-name { font-size: 14px; }
+    .client-email { font-size: 12px; }
+
+    .detail-ligne { font-size: 13px; }
+
+    .commande-footer {
+        padding: 12px 14px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .total-amount { font-size: 18px; }
+
+    .statut-form { width: 100%; }
+    .statut-select { flex: 1; }
+    .btn-update { width: 100%; justify-content: center; }
+}
+
+@media (max-width: 480px) {
+    .page-title { font-size: 20px; }
+    .commande-body { padding: 12px; }
+    .commande-footer { padding: 10px 12px; }
+    .commande-header { padding: 10px 12px; }
+    .total-amount { font-size: 16px; }
+    .detail-ligne { font-size: 12px; }
+}
